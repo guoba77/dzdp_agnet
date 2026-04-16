@@ -1,0 +1,15 @@
+{
+  "id": "meituanAI",
+  "name": "meituanAI",
+  "displayName": "meituanAI",
+  "version": "1.0.0",
+  "description": "uni-app Vue3 + uView Plus（微信小程序 AI 对话示例）",
+  "engines": {
+    "HBuilderX": "^3.99"
+  },
+  "dependencies": {
+    "echarts": "^6.0.0",
+    "sass": "^1.99.0",
+    "uview-plus": "^3.7.30"
+  }
+}

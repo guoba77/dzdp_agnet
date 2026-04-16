@@ -1,0 +1,30 @@
+{
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^u-(.*)": "uview-plus/components/u-$1/u-$1.vue"
+    }
+  },
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "大众点评店铺AI智能分析",
+        "backgroundColor": "#F9FAFB",
+        "disableScroll": true,
+        "app-plus": {
+          "softinputMode": "adjustPan",
+          "bounce": "none"
+        }
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "大众点评店铺AI智能分析",
+    "navigationBarBackgroundColor": "#FFFFFF",
+    "backgroundColor": "#F9FAFB",
+    "disableScroll": true
+  }
+}
